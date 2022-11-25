@@ -14,7 +14,7 @@ Vervolgens zijn we begonnen met het ontwerpen, iedereen heeft wat schetsen gemaa
 
 Nazneen vertelde dat zij al een sidebar had waar we mee konden beginnen. Iedereen vond dat het er erg goed uitzag en dit zouden gebruiken voor onze pagina.
 
-#Bouwen
+# Bouwen
 Vervolgens zijn we begonnen met bouwen. Ik ben aan de slag gegaan met de pagina waar de formulieren getoond worden. Zo ziet mijn html eruit: 
 <img width="953" alt="Schermafbeelding 2022-11-25 om 10 55 10" src="https://user-images.githubusercontent.com/112861069/203954063-78756eea-d648-4cbe-907f-63bed83e62ee.png">
 
