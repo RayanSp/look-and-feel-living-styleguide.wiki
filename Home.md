@@ -8,8 +8,9 @@ We zijn begonnen met alle ontwerpen van vinimini in miro te uploaden. Zo hadden 
 # Ontwerpen
 
 Vervolgens zijn we begonnen met het ontwerpen, iedereen heeft wat schetsen gemaakt. Deze toonde wij vervolgens aan elkaar. Dit zijn mijn schetsen;
-...
-...
+
+![Foto 25-11-2022 11 21 21](https://user-images.githubusercontent.com/112861069/203962092-0841e2d2-46d6-4f72-b277-d8297cd7003e.jpg)
+![Foto 25-11-2022 11 21 17](https://user-images.githubusercontent.com/112861069/203962108-31186242-ff38-44ca-bb0a-25bf39d64cca.jpg)
 
 
 Nazneen vertelde dat zij al een sidebar had waar we mee konden beginnen. Iedereen vond dat het er erg goed uitzag en dit zouden gebruiken voor onze pagina.
